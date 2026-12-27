@@ -1,0 +1,34 @@
+# Datasets and generated runs
+data/
+datasets/
+outputs/
+output/
+runs/
+*.ply
+*.tsv4
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+config.json
+training.json
+metrics_*.json
+fps_*.json
+renders_*/
+# Local Python and CUDA builds
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
